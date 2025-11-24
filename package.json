@@ -1,0 +1,15 @@
+{
+  "name": "csv-to-xlsx-converter",
+  "version": "1.0.0",
+  "description": "A simple tool to convert CSV files to XLSX format",
+  "main": "csv-to-xlsx.js",
+  "scripts": {
+    "convert": "node csv-to-xlsx.js"
+  },
+  "keywords": ["csv", "xlsx", "excel", "converter"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
